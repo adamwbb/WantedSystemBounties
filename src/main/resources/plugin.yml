@@ -1,0 +1,18 @@
+name: WantedSystemBounties
+version: 1.0.0
+main: com.webbservermc.wanted.WantedSystemBounties
+api-version: 1.13
+depend: [Vault]
+softdepend: [Citizens, Factions, Towny, WorldGuard, Essentials]
+commands:
+  bounty:
+    description: Manage bounties, view the board, or track targets.
+    usage: /bounty <help|board|track|set|remove|sync|reload>
+    aliases: [bounties, wanted]
+permissions:
+  bounty.admin:
+    description: Allows use of admin bounty commands.
+    default: op
+  bounty.player:
+    description: Allows use of player bounty commands.
+    default: true
